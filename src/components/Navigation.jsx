@@ -1,3 +1,4 @@
+import { faBook } from "@fortawesome/free-solid-svg-icons";
 import { faAt } from "@fortawesome/free-solid-svg-icons/faAt";
 import { faAward } from "@fortawesome/free-solid-svg-icons/faAward";
 import { faBars } from "@fortawesome/free-solid-svg-icons/faBars";
@@ -23,7 +24,7 @@ export default function Navigation({ ...props }) {
 
     const navItems = [
         { icon: faMugHot, label: t("navigation.home"), href: '/#home' },
-        { icon: faMugHot, label: t("navigation.articles"), href: 'https://abolraj.github.io/articles' },
+        { icon: faBook, label: t("navigation.articles"), href: 'https://abolraj.github.io/articles' },
         { icon: faInfo, label: t("navigation.about"), href: '/#about' },
         { icon: faDumbbell, label: t("navigation.skills"), href: '/#skills' },
         { icon: faBriefcase, label: t("navigation.experiences"), href: '/#experience' },
