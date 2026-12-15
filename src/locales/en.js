@@ -170,6 +170,7 @@ export default {
     },
     "navigation": {
         "home": "Home",
+        "articles": "Articles",
         "about": "About",
         "skills": "Skills",
         "experiences": "Experiences",

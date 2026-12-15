@@ -170,6 +170,7 @@ export default {
     },
     "navigation": {
         "home": "خانه",
+        "articles": "مقالات",
         "about": "درباره",
         "skills": "مهارت‌ها",
         "experiences": "تجربیات",
